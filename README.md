@@ -5,8 +5,9 @@
 ## 安裝
 
 1. 在 Chrome 啟用 Tampermonkey。
-2. 開啟 [安裝腳本](https://raw.githubusercontent.com/xup61069/youtube-watch-minimal/main/youtube-animated.user.js)，在 Tampermonkey 確認安裝或更新。
-3. 停用舊版腳本和重複的 Stylus 樣式，再重新整理影片頁。
+2. 開啟 [安裝腳本](https://raw.githubusercontent.com/xup61069/youtube-watch-minimal/refs/heads/main/youtube-animated.user.js)，在 Tampermonkey 確認安裝或更新。
+3. 若安裝畫面仍顯示 v5.0.1，請改用 [v5.0.2 固定版本](https://raw.githubusercontent.com/xup61069/youtube-watch-minimal/v5.0.2/youtube-animated.user.js) 取得 60px 感應區。固定版本連結不會隨主分支更新。
+4. 停用舊版腳本和重複的 Stylus 樣式，再重新整理影片頁。
 
 ## 運作方式
 
