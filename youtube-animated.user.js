@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube 自動隱藏導覽列＋自動置頂
 // @namespace    youtube-minimal
-// @version      5.0.1
+// @version      5.0.2
 // @description  僅在 watch?v= 影片頁啟用原版動畫，載入期間修正延遲捲動。
 // @match        https://www.youtube.com/*
 // @run-at       document-start
@@ -53,13 +53,15 @@
 
             & #masthead-container:not(:hover, :has(input:focus, :focus-visible)) {
                 &, & * { pointer-events: none !important; }
-                &::before {
-                    content: "";
-                    position: absolute;
-                    inset: 0 0 auto;
-                    height: 36px;
-                    pointer-events: auto !important;
-                }
+            }
+
+            & #masthead-container::before {
+                z-index: -1;
+                content: "";
+                position: absolute;
+                inset: 0 0 auto;
+                height: 60px;
+                pointer-events: auto !important;
             }
 
             & #masthead-container:is(:hover, :has(input:focus, :focus-visible)) {
