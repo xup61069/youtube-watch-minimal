@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube 自動隱藏導覽列＋自動置頂
 // @namespace    youtube-minimal
-// @version      5.0.0
+// @version      5.0.1
 // @description  僅在 watch?v= 影片頁啟用原版動畫，載入期間修正延遲捲動。
 // @match        https://www.youtube.com/*
 // @run-at       document-start
@@ -57,7 +57,7 @@
                     content: "";
                     position: absolute;
                     inset: 0 0 auto;
-                    height: 12px;
+                    height: 36px;
                     pointer-events: auto !important;
                 }
             }
